@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LIVE CODY — Monaco Live Editor</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Monaco (loaded from CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/monaco-editor/0.44.0/min/vs/loader.min.js"></script>
+</head>
+<body class="light">
+  <header class="topbar">
+    <div class="brand">Create, Code, Run — with LIVECODY</div>
+    <div class="controls">
+      <label class="toggle"><input id="autoRun" type="checkbox" checked><span>Auto Run</span></label>
+      <button id="runBtn" title="Run (Ctrl/Cmd+Enter)">▶ Run</button>
+      <div class="zoom-controls" title="Zoom code">
+        <button id="zoomOut" aria-label="Zoom out">−</button>
+        <div id="zoomDisplay">14px</div>
+        <button id="zoomIn" aria-label="Zoom in">+</button>
+      </div>
+      <button id="themeBtn">Dark</button>
+      <button id="exportBtn">⬇ Export</button>
+    </div>
+  </header>
+
+  <main class="container" id="container">
+    <section class="editors" id="editors">
+      <div class="editor-tabs" role="tablist" aria-label="Editor Tabs">
+        <button class="tab active" data-target="html" role="tab">HTML</button>
+        <button class="tab" data-target="css" role="tab">CSS</button>
+        <button class="tab" data-target="js" role="tab">JS</button>
+      </div>
+      <div class="editor-panels">
+        <div id="editor-html" class="editor active" role="region" aria-label="HTML editor"></div>
+        <div id="editor-css" class="editor" role="region" aria-label="CSS editor"></div>
+        <div id="editor-js" class="editor" role="region" aria-label="JavaScript editor"></div>
+      </div>
+    </section>
+
+    <div id="divider" class="divider" title="Drag to resize"></div>
+
+    <section class="preview" id="preview">
+      <div class="preview-header">Live Preview</div>
+      <iframe id="result" sandbox="allow-scripts allow-same-origin"></iframe>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="left">Made with ❤️ — Shishant Bhandari</div>
+    <div class="right">
+      <a href="https://www.linkedin.com/in/shishant-bhandari-40a771191/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <span>•</span>
+      <a href="https://github.com/code-Bhandari" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
